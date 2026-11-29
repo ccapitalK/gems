@@ -39,6 +39,7 @@ A (non-exhaustive) list of cool articles about computing I've found on the inter
 - [Cold Blooded Software](https://dubroy.com/blog/cold-blooded-software/)
 - [Attempting Deep Work, Surviving Long Projects (Jonathan Blow's best talk)](https://www.youtube.com/watch?v=CCVVLAs9mJU)
 - [Protect Your shed](https://dylanbutler.dev/blog/protect-your-shed/)
+- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
 
 ## Machine Learning/AI
 
