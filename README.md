@@ -158,6 +158,7 @@ A (non-exhaustive) list of cool articles about computing I've found on the inter
 - [Friends don't let Friends use Ollama](https://sleepingrobots.com/dreams/stop-using-ollama/)
 - [The Treacherous Optimization](https://ridiculousfish.com/blog/posts/old-age-and-treachery.html)
 - [The Root of The Root of All Evil](https://www.youtube.com/watch?v=hpj6r6CjJf8)
+- [Typing the technical interview](https://aphyr.com/posts/342-typing-the-technical-interview)
 
 ## Computer Engineering
 
